@@ -1,0 +1,4 @@
+pair,nmi,ari
+Louvain vs Label-Propagation,0.6073273825046163,0.5973999089140065
+Louvain vs Girvan-Newman,0.6026163166595302,0.5190218434488848
+Label-Propagation vs Girvan-Newman,0.5759889727705786,0.5709040844424048
